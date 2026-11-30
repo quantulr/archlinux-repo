@@ -20,6 +20,7 @@ packages/
 ├── mygit.toml
 ├── mygo-music.toml
 ├── umbriel-git.toml
+├── uniclipboard.toml
 └── xdg-desktop-portal-umbriel-git.toml
 pkgbuilds/
 ├── ely-office-bin/

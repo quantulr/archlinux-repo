@@ -1,0 +1,9 @@
+# GitHub prebuilt：直接下载上游发布的 Arch 包
+[package]
+name = "uniclipboard"
+source = "github"
+method = "prebuilt"
+repo = "https://github.com/UniClipboard/UniClipboard"
+asset = "*-linux-amd64.pkg.tar.zst"
+tag_prefix = "desktop/v"
+version = "2.0.1-1"
