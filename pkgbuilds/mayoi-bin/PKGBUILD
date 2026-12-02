@@ -1,6 +1,6 @@
 # Maintainer: quantulr
 pkgname=mayoi-bin
-pkgver=0.23.6
+pkgver=0.23.8
 pkgrel=1
 pkgdesc='A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron)'
 arch=('x86_64' 'aarch64')
@@ -10,8 +10,8 @@ depends=('gtk3' 'webkit2gtk-4.1' 'libsecret')
 optdepends=('gtk-layer-shell')
 source_x86_64=("https://github.com/sorrycc/Mayoi/releases/download/v${pkgver}/mayoi_${pkgver}_amd64.deb")
 source_aarch64=("https://github.com/sorrycc/Mayoi/releases/download/v${pkgver}/mayoi_${pkgver}_arm64.deb")
-sha256sums_x86_64=('9090752a2ba10264b52be09f09581f5658e99737d47a7f01b08b6bee9d35106b')
-sha256sums_aarch64=('f7239cb184003bc7127db41827ddf4ce8d03427818c5eff53a6e805730407728')
+sha256sums_x86_64=('3298ad5d57c69e0879ca52cb8cf56cf06c29f124f9ed7865e15d773d4c50e5a6')
+sha256sums_aarch64=('9a84b61df7e3432b986ae2863e59b395be35a26276727bc213d1eb9aaf931fc5')
 
 package() {
   cd "$srcdir"
