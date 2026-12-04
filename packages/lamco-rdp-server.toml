@@ -1,0 +1,6 @@
+# AUR 来源：clone AUR 仓库后直接 makepkg
+[package]
+name = "lamco-rdp-server"
+source = "aur"
+url = "https://aur.archlinux.org/lamco-rdp-server.git"
+version = "1.4.6-1"

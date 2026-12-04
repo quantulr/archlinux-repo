@@ -15,6 +15,7 @@ packages/
 ├── fselect.toml
 ├── immich-mygo-git.toml
 ├── kero.toml
+├── lamco-rdp-server.toml
 ├── luciole-git.toml
 ├── mayoi-bin.toml
 ├── mygit.toml
