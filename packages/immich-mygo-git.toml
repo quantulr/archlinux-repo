@@ -2,6 +2,6 @@
 [package]
 name = "immich-mygo-git"
 source = "pkgbuild"
-version = "0.1.0.r132.g96afa05-1"
-last_built = "2026-12-06T16:19:43Z"
-vcs_revision = "96afa05627df2716144c069819faa57b33a2f6ec"
+version = "0.1.0.r142.g5413007-1"
+last_built = "2026-12-06T23:11:39Z"
+vcs_revision = "54130071f38e5c6d8268f2f6b547bc4af1bccc15"
