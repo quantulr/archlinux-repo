@@ -1,6 +1,6 @@
 # Maintainer: quantulr
 pkgname=ely-office-bin
-pkgver=0.1.18
+pkgver=0.1.20
 pkgrel=1
 pkgdesc='Ely Office: all-in-one office suite with documents, spreadsheets, presentations, PDF, mail, notes and a Git client'
 arch=('x86_64')
@@ -20,7 +20,7 @@ provides=('ely-doc' 'ely-mail' 'ely-mark' 'ely-pdf' 'ely-show' 'ely-table' 'ely-
 conflicts=('ely-doc' 'ely-mail' 'ely-mark' 'ely-pdf' 'ely-show' 'ely-table' 'ely-tree')
 options=('!strip' '!debug')
 source=("ely-office_${pkgver}-1_amd64.deb::${url}/releases/download/v${pkgver}/ely-office_${pkgver}-1_amd64.deb")
-sha256sums=('e237284acc4b24260f46e85d2a41f0f40f1969bb72b1b43d12e4c19441fe76aa')
+sha256sums=('b8cc598a84725e582ae5a6d33c57e4785a4ef7f53d42a8d35244a3a2609f3a19')
 
 package() {
   # 上游 .deb 已按 /opt/ely-office 与 /usr 的布局构建，直接解包安装
