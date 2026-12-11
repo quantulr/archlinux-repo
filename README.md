@@ -6,6 +6,7 @@
 
 ```
 packages/
+├── arch-repo-update.toml
 ├── bili-fm.toml
 ├── claude-code.toml
 ├── crush.toml

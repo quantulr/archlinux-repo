@@ -1,0 +1,8 @@
+# GitHub prebuilt：直接下载上游发布的 Arch 包
+[package]
+name = "arch-repo-update"
+source = "github"
+method = "prebuilt"
+repo = "https://github.com/quantulr/arch-repo-update"
+asset = "arch-repo-update-[0-9]*-x86_64.pkg.tar.zst"
+version = "0.1.0-8"
