@@ -17,14 +17,11 @@ packages/
 ├── immich-mygo-git.toml
 ├── kero.toml
 ├── lamco-rdp-server.toml
-├── luciole-git.toml
 ├── mayoi-bin.toml
 ├── mygit.toml
 ├── mygo-music.toml
 ├── oi-bin.toml
-├── umbriel-git.toml
-├── uniclipboard.toml
-└── xdg-desktop-portal-umbriel-git.toml
+└── uniclipboard.toml
 pkgbuilds/
 ├── ely-office-bin/
 │   └── PKGBUILD

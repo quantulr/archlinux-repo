@@ -136,7 +136,7 @@ packages/*.toml（pkgbuild 来源另含 pkgbuilds/<name>/PKGBUILD）
 - `-git` AUR 包不要改回用 AUR RPC 的 `version` 判断更新，必须使用 `vcs_revision`。
 - 自建 PKGBUILD 位于 `pkgbuilds/<name>/`；TOML `name` 必须等于 PKGBUILD 的 `pkgname`（单包）或 `pkgbase`。VCS 包以 `-git` 结尾，prepare 按第一个 `git+` 源的 branch/tag 跟踪 commit，构建后记录 `vcs_revision`。
 - 删除 `packages/*.toml` 后，依赖 `prepare` 的 reconcile 在下一轮清理 release；不要假设删文件本身会立即删除资产。
-- AUR 构建只安装官方仓库依赖；AUR-only 运行时依赖（例如 `umbriel-git` 依赖 `xdg-desktop-portal-umbriel-git`）必须先在本仓库中构建，否则用户安装时缺依赖。
+- AUR 构建只安装官方仓库依赖；AUR-only 运行时依赖必须先在本仓库中构建，否则用户安装时缺依赖。
 - 新增 GitHub `mygo` 包前确认其锁定的 mygo ≥ v0.7.4；当前 workflow 不会自动升级项目里的 mygo 工具。
 - 修改 workflow 后用 actionlint 校验；修改 Python 脚本后用 `py_compile`。`publish.py` 会修改 release，`record_versions.py` 会修改 TOML，本地运行前确认意图。
 - `GITHUB_TOKEN` 推送的提交不会触发新 workflow；版本回写提交也带 `[skip ci]`，避免循环。

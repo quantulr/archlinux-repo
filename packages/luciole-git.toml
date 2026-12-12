@@ -1,8 +1,0 @@
-# AUR 来源（-git 包：按上游 commit 检测更新）
-[package]
-name = "luciole-git"
-source = "aur"
-url = "https://aur.archlinux.org/luciole-git.git"
-version = "1.1.0.r726.g725d8710c-1"
-last_built = "2026-12-12T04:23:01Z"
-vcs_revision = "725d8710cb2818d6b7d3ac4aed89ca6f1c7f739e"
