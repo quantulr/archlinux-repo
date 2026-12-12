@@ -21,6 +21,7 @@ packages/
 ├── mayoi-bin.toml
 ├── mygit.toml
 ├── mygo-music.toml
+├── oi-bin.toml
 ├── umbriel-git.toml
 ├── uniclipboard.toml
 └── xdg-desktop-portal-umbriel-git.toml
@@ -29,7 +30,9 @@ pkgbuilds/
 │   └── PKGBUILD
 ├── immich-mygo-git/
 │   └── PKGBUILD
-└── mayoi-bin/
+├── mayoi-bin/
+│   └── PKGBUILD
+└── oi-bin/
     └── PKGBUILD
 .github/
 ├── scripts/

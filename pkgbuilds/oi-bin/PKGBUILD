@@ -1,0 +1,19 @@
+# Maintainer: quantulr
+pkgname=oi-bin
+pkgver=0.1.22
+pkgrel=1
+pkgdesc='A coding agent in one native binary'
+arch=('x86_64' 'aarch64')
+url='https://github.com/egoist/oi'
+license=('MIT')
+options=('!strip' '!debug')
+source_x86_64=("${url}/releases/download/v${pkgver}/oi-linux-x64")
+source_aarch64=("${url}/releases/download/v${pkgver}/oi-linux-arm64")
+sha256sums_x86_64=('0e1c71ffe1a4fad0b49eb21b698e9d0df33083121d3d9194651097919be31550')
+sha256sums_aarch64=('753b632cf65dfcd269de599ce7538a3a0709141d63a81aff50750b01c447dc44')
+
+package() {
+  local _bin=oi-linux-x64
+  [[ $CARCH == aarch64 ]] && _bin=oi-linux-arm64
+  install -Dm755 "${srcdir}/${_bin}" "${pkgdir}/usr/bin/oi"
+}

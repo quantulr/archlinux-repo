@@ -1,0 +1,5 @@
+# 自建 PKGBUILD：从上游 GitHub release 下载静态二进制
+[package]
+name = "oi-bin"
+source = "pkgbuild"
+version = "0.1.22-1"
