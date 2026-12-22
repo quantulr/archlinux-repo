@@ -3,5 +3,5 @@
 name = "dbx-bin"
 source = "aur"
 url = "https://aur.archlinux.org/dbx-bin.git"
-version = "0.6.83-1"
-last_built = "2026-12-17T09:31:19Z"
+version = "0.6.84-1"
+last_built = "2026-12-22T11:16:16Z"
