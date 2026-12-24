@@ -1,8 +1,0 @@
-# AUR 来源（-git 包：按上游 commit 检测更新）
-[package]
-name = "fcitx5-qingjian-git"
-source = "aur"
-url = "https://aur.archlinux.org/fcitx5-qingjian-git.git"
-version = "0.4.1.r133.gc8802b91-1"
-last_built = "2026-12-23T14:58:09Z"
-vcs_revision = "c8802b917d441ab095d6689064a59378e70c94da"
